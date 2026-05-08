@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/vrykolakas",
     "maintainers": [
       {
@@ -16,72 +16,154 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "vrykolakas",
-    "name": "",
-    "aliases": [],
+    "name": "Vrykolakas",
+    "aliases": [
+      { "name": "Vourkolakas", "language": "Greek (variant)", "region": "Greece" },
+      { "name": "Vourvoulakas", "language": "Greek (variant)", "region": "Greece" },
+      { "name": "Vorvolakas", "language": "Greek (variant)", "region": "Greece" },
+      { "name": "Brukolakas", "language": "Greek (older transliteration)", "region": "Greece" },
+      { "name": "Vrikolakas", "language": "Greek (transliteration)", "region": "Greece" }
+    ],
     "category": "UNDEAD",
-    "subcategory": "Unknown",
+    "subcategory": "Greek revenant",
     "tags": [
+      "greek",
+      "balkan",
+      "undead",
+      "revenant",
+      "vampire-tradition",
       "folklore",
-      "mythology"
+      "mythology",
+      "europe"
     ],
     "status": "documented",
     "description": {
-      "summary": "No description available.",
-      "full": ""
+      "summary": "A revenant of Greek folk belief — an undead, often swollen and bloated corpse held to leave the grave at night and afflict the living, with strong continuity to wider Balkan vampire traditions.",
+      "full": "The vrykolakas (Greek: βρυκόλακας) is a malevolent undead being of Greek folk tradition, particularly associated with the Aegean islands, Crete, Mainland Greece, and Greek-speaking Balkan and Anatolian communities. The corpse of a vrykolakas was reported as undecayed, swollen 'drum-like', red-faced, and gorged as if with new blood; some accounts emphasise red hair and grey eyes. People could become vrykolakes through sacrilegious living, excommunication, burial in unconsecrated ground, eating meat from animals killed by wolves or werewolves, or being buried improperly. Once active, the vrykolakas was said to leave its grave at night, knock at doors and call the inhabitants by name (answering on the first call was thought to invite death), spread plague, harass relatives, and in some accounts cannibalise (preferring the human liver) rather than drink blood as in the Western vampire stereotype. Defences included exhumation on a Saturday, beheading, impaling, and cremation; preventive measures included burying corpses face down or weighting them with stones. The vrykolakas tradition is closely linked, etymologically and culturally, to broader Slavic and Balkan revenant beliefs and to one of the best-known early Western European reports of vampirism — Joseph Pitton de Tournefort's 1717 account of an exhumation he witnessed on Mykonos in 1700/1701."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "From a South Slavic source related to the Bulgarian върколак (varkolak) and Serbo-Croatian vukodlak, originally meaning 'wolf-haired' or 'werewolf'; in Greek the word's referent shifted from werewolf to revenant.",
+      "meaning": "Originally 'wolf-pelted, werewolf'; in modern Greek folklore, an undead revenant.",
+      "first_use": "Greek attestations from the medieval and early modern period; the term and concept are documented in Western Europe from the early 18th century via Tournefort and others."
     }
   },
+
   "classification": {
     "taxonomy": {
       "category": "UNDEAD",
-      "type": "Unknown",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "type": "Revenant",
+      "subtype": "Greek vampire tradition",
+      "variant": "Aegean / Balkan"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "vampire", "name": "Vampire", "relationship": "superset", "description": "Broader European undead complex of which vrykolakas is one regional form" },
+      { "id": "vukodlak", "name": "Vukodlak", "relationship": "counterpart", "description": "Serbo-Croatian wolf-revenant, etymological cognate" },
+      { "id": "strigoi", "name": "Strigoi", "relationship": "similar", "description": "Romanian undead with comparable folk role" },
+      { "id": "upior", "name": "Upiór", "relationship": "similar", "description": "Slavic undead, etymological ancestor of 'vampire'" },
+      { "id": "callicantzaros", "name": "Kallikantzaros", "relationship": "related", "description": "Greek malevolent goblin-like spirit (distinct but sometimes confused)" },
+      { "id": "draugr", "name": "Draugr", "relationship": "similar", "description": "Norse undead inhabiting its own corpse" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "coloration": ["ruddy", "swollen", "purple-red"],
+      "features": [
+        { "feature": "Bloated 'drum-like' body", "description": "Corpse is described as swollen, taut, and resonant when struck — a feature emphasised by Tournefort's 1700/1701 account", "frequency": "common" },
+        { "feature": "Lack of decay", "description": "Body is reported as preserved beyond what natural decomposition would allow", "frequency": "common" },
+        { "feature": "Red hair and grey eyes (some traditions)", "description": "Greek folk beliefs sometimes associated red hair and grey eyes with vampirism", "frequency": "occasional" },
+        { "feature": "Fresh blood appearance", "description": "Liquid blood reported in mouth, around the body, or pooling in the coffin", "frequency": "common" }
+      ],
+      "morphology": "An animated corpse retaining the form of the deceased, often described as larger and more swollen than in life."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Leaving the grave at night", "description": "Returns to its home or village to harass the living", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Calling residents by name", "description": "Knocks at doors and calls inhabitants by name; answering the first call invites death", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Spreading plague and disease", "description": "Outbreaks of unexplained death in a village were attributed to the action of a vrykolakas", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Cannibalism (livers preferred)", "description": "Some Greek accounts emphasise the eating of organs, especially the liver, in contrast to the Western blood-drinking stereotype", "frequency": "occasional", "evidence_level": "folklore" },
+      { "ability": "Poltergeist-like harassment", "description": "Tournefort and other observers describe the vrykolakas being blamed for nighttime disturbances and unexplained noise", "frequency": "common", "evidence_level": "reported" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "nocturnal",
+      "disposition": "aggressive",
+      "social_structure": "solitary",
+      "habitat_preference": ["graveyards", "villages of the deceased's family", "isolated rural communities"],
+      "diet": "Reported to feed on human flesh and especially the liver in some Greek accounts, in contrast to blood-drinking Western vampires.",
+      "patterns": [
+        "Most active at night and on Saturdays in some regions (when conversely some traditions hold that vrykolakes cannot rise, allowing safe exhumation)",
+        "Revisits home or kin most aggressively in the days and weeks after burial",
+        "Provokes village-scale exhumation and counter-rite responses"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "Strongest in the Greek-speaking world: mainland Greece, the Aegean islands (especially Mykonos, Santorini, Crete, and Chios), and historically Greek communities of Anatolia, Cyprus, and the southern Balkans.",
+      "continents": ["Europe", "Asia"],
+      "countries": ["Greece", "Cyprus", "Turkey (historic Greek populations)", "North Macedonia", "Albania"],
+      "regions": [
+        "Aegean islands",
+        "Crete",
+        "Cyclades",
+        "Mainland Greece",
+        "Southern Balkans"
+      ]
     },
-    "hotspots": [],
+    "hotspots": [
+      {
+        "name": "Mykonos",
+        "location": {
+          "description": "Cycladic island, site of Tournefort's 1700/1701 vrykolakas exhumation account",
+          "country": "Greece",
+          "region": "Cyclades",
+          "coordinates": { "latitude": 37.45, "longitude": 25.33 }
+        },
+        "peak_period": "1700–1701",
+        "notes": "Site of the most-cited Western European report of a vrykolakas, recorded by the French naturalist Joseph Pitton de Tournefort and published 1717."
+      },
+      {
+        "name": "Santorini (Thera)",
+        "location": {
+          "description": "Cycladic volcanic island; in Greek folk-belief reputed for an unusually high incidence of vrykolakes due to its volcanic soil",
+          "country": "Greece",
+          "region": "Cyclades",
+          "coordinates": { "latitude": 36.4, "longitude": 25.43 }
+        },
+        "peak_period": "17th–19th century",
+        "notes": "Greek proverb 'sending a vrykolakas to Santorini' reflects the island's traditional reputation for handling the undead."
+      }
+    ],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
+        "date": "Medieval",
         "circa": true,
-        "source": "Traditional folklore"
-      }
+        "source": "Greek ecclesiastical and folk sources"
+      },
+      "peak_activity_periods": [
+        { "period": "17th–18th century", "description": "Major Western European interest, including Tournefort's Mykonos report and incorporation into early vampire literature" },
+        { "period": "19th century", "description": "Greek folkloristic documentation by Nikolaos Politis and others" }
+      ]
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Greek Orthodox folk culture, with substantial influence from neighbouring Slavic and Balkan revenant traditions.",
+      "earliest_accounts": "Medieval Greek ecclesiastical and folk sources discuss undecayed, restless corpses; the dense Western record begins with 17th–18th century travel literature.",
+      "folklore_connections": "Closely tied to wider Slavic and Balkan vampire traditions (vukodlak, varkolak, strigoi); mediates many features of these into Western European vampire literature."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "1717-01-01", "event": "Joseph Pitton de Tournefort publishes his Relation d'un voyage du Levant, including a detailed account of a vrykolakas exhumation he witnessed on Mykonos in 1700–1701", "significance": "One of the most influential Western European reports of folk vampirism", "source": "Tournefort, Relation d'un voyage du Levant (1717)" },
+      { "date": "1746-01-01", "event": "Augustin Calmet publishes his Treatise on Vampires and Revenants, drawing on Greek vrykolakas reports as well as Slavic material", "significance": "Helps establish the Western European vampire genre", "source": "Calmet, Dissertations sur les apparitions (1746)" },
+      { "date": "1871-01-01", "event": "Nikolaos Politis begins systematic Greek folklore research that will document vrykolakas beliefs in detail", "significance": "Foundational Greek-language scholarship on the tradition", "source": "Politis, Modern Greek Folkloristics" }
+    ],
+    "modern_era": "Vrykolakas figures have been widely adopted into Greek and international literature, film, and games, from Greek folk-horror cinema to international vampire fiction. Within Greece, ethnographic and theological work continues, and the older folk-practice of exhumation has been replaced by historical and cultural memory."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
@@ -89,38 +171,159 @@
       "disputed": 0,
       "debunked": 0
     },
-    "notable": [],
+    "notable": [
+      {
+        "id": "vrykolakas-sighting-1701-mykonos",
+        "name": "Mykonos exhumation reported by Tournefort",
+        "date": { "value": "1701-01-01", "precision": "approximate" },
+        "location": {
+          "description": "Mykonos, Cyclades; village described in Tournefort's narrative",
+          "country": "Greece",
+          "region": "Cyclades",
+          "coordinates": { "latitude": 37.45, "longitude": 25.33, "precision": "approximate" }
+        },
+        "witnesses": { "count": 1, "types": ["Joseph Pitton de Tournefort (French royal botanist)"], "credibility_factors": ["Educated eyewitness", "Published account"] },
+        "description": "While travelling in the Levant, the French royal botanist Joseph Pitton de Tournefort witnessed villagers on Mykonos exhume the corpse of a recently buried man whom they believed had become a vrykolakas. Tournefort reports that the corpse was opened, the heart treated with hot oil, and finally cremated after lesser remedies were judged ineffective. He treats the affair with skepticism and ascribes the alleged hauntings to mass hysteria.",
+        "credibility": { "rating": "medium", "factors": ["Direct eyewitness account by an educated observer", "Published in 1717 in Tournefort's Relation d'un voyage du Levant"], "notes": "Frequently cited as one of the most important early Western accounts of folk vampirism." },
+        "sources": ["Tournefort, Relation d'un voyage du Levant (Paris, 1717)"],
+        "featured": true
+      }
+    ],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": [
+      {
+        "id": "vrykolakas-evidence-tournefort",
+        "type": "travel narrative",
+        "name": "Tournefort, Relation d'un voyage du Levant",
+        "date": "1717",
+        "description": "Two-volume travel work by the French royal botanist Joseph Pitton de Tournefort, including his eyewitness account of a vrykolakas exhumation on Mykonos in 1700–1701.",
+        "status": "verified",
+        "analysis": "Foundational early-modern documentary record of a Greek vampire-tradition incident.",
+        "source": "Joseph Pitton de Tournefort (1717)"
+      }
+    ]
   },
+
   "theories": {
-    "paranormal": [],
-    "scientific": [],
-    "skeptical": []
+    "paranormal": [
+      {
+        "name": "Restless or excommunicated dead",
+        "description": "Within Greek Orthodox folk theology, the vrykolakas is the body of a person who has died excommunicate or in grave sin, and whose corpse therefore does not decompose normally and instead becomes a vehicle for malevolent activity.",
+        "proponents": ["Greek Orthodox folk tradition"],
+        "evidence_cited": ["Reported correlation of vrykolakas cases with excommunication, irregular burial, or moral transgression"]
+      }
+    ],
+    "scientific": [
+      {
+        "name": "Misinterpretation of normal decomposition",
+        "description": "Modern forensic-historical research interprets the bloating, blood-stained mouth, lengthened nails, and 'fresh' appearance of vrykolakas corpses as ordinary stages of post-mortem change misread by villagers.",
+        "proponents": ["Paul Barber (1988), Vampires, Burial, and Death"],
+        "evidence_cited": ["Standard taphonomic processes (gas-driven swelling, post-mortem purge fluid, skin slippage)"]
+      },
+      {
+        "name": "Disease epidemiology",
+        "description": "Outbreaks of plague, tuberculosis, or rabies in close-knit villages can produce clustered deaths and nighttime distress that are then attributed to a vrykolakas.",
+        "proponents": ["Comparative folklore and history of medicine"],
+        "evidence_cited": ["Documented co-occurrence of vampire-panic outbreaks with epidemic disease in early-modern Europe"]
+      }
+    ],
+    "skeptical": [
+      {
+        "name": "Mass hysteria and folk explanation",
+        "description": "Vrykolakas episodes, including the Mykonos affair, are read as collective panic in which sleeplessness, fear, and grief drive a village toward ritualised exhumation rather than as evidence of an external entity.",
+        "proponents": ["Tournefort (1717)", "Modern folkloristic scholarship"],
+        "evidence_cited": ["Tournefort's own diagnosis of the Mykonos events as hysteria", "Cross-cultural patterning of vampire-panic episodes"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Greek Orthodox folk theology of the unquiet dead",
+        "Aegean island vampire-panic traditions",
+        "Greek folk preventive and counter-rites (face-down burial, weighting, exhumation, cremation)"
+      ],
+      "stories": [
+        "Tournefort's Mykonos vrykolakas (1700/1701)",
+        "Santorini as the proverbial 'island of vrykolakes' in Greek folklore"
+      ],
+      "beliefs": "Vrykolakes were widely believed in until well into the 19th and even early 20th century in some Greek-speaking communities, with documented cases of village-level exhumation rituals."
+    },
+    "indigenous": {
+      "cultures": ["Greek (mainland and island)", "Greek Orthodox communities of the Balkans and Anatolia"],
+      "significance": "An integral part of Greek folk theology and ritual practice surrounding death, burial, and the social handling of unresolved deaths.",
+      "sensitivity_note": "Where the vrykolakas tradition is discussed alongside actual local burial practice, treatments should respect that this material is bound up with Greek Orthodox theology and grief.",
+      "respect_guidelines": "Where possible cite Greek-language ethnographic literature (e.g., Politis, Loukatos)."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
+      "literature": [
+        "Joseph Pitton de Tournefort, Relation d'un voyage du Levant (1717)",
+        "Augustin Calmet, Dissertations sur les apparitions (1746)",
+        "Paul Barber, Vampires, Burial, and Death (1988)"
+      ],
+      "film_tv": [
+        "I Vampyri (Mario Bava, 1956 — early Italian vampire film with Greek-Balkan motifs)",
+        "Various modern Greek folk-horror productions"
+      ],
       "games": [],
+      "music": [],
       "other": []
     }
   },
+
   "research": {
-    "researchers": [],
+    "researchers": [
+      { "name": "Joseph Pitton de Tournefort", "affiliation": "French royal botanist", "contribution": "Eyewitness 1700/1701 Mykonos vrykolakas account (publ. 1717)", "period": "Early 18th century" },
+      { "name": "Augustin Calmet", "affiliation": "Benedictine monk and biblical scholar", "contribution": "1746 treatise that gathers and analyses vrykolakas and other vampire reports", "period": "Mid-18th century" },
+      { "name": "Nikolaos Politis", "affiliation": "University of Athens (folklore)", "contribution": "Founder of modern Greek folkloristics; substantial documentation of vrykolakas tradition", "period": "Late 19th–early 20th century" },
+      { "name": "Paul Barber", "affiliation": "Independent scholar (USA)", "contribution": "Forensic-historical analysis of vampire and revenant cases including vrykolakas", "period": "Late 20th century" }
+    ],
     "organizations": [],
-    "ongoing_studies": "None documented"
+    "ongoing_studies": "Vrykolakas material is studied within Greek folkloristics, Orthodox theology, the history of medicine, and the broader history of European vampire belief."
   },
-  "sources": []
+
+  "sources": [
+    {
+      "id": "wikipedia-vrykolakas",
+      "type": "website",
+      "title": "Vrykolakas",
+      "url": "https://en.wikipedia.org/wiki/Vrykolakas",
+      "publication": "Wikipedia",
+      "accessed": "2026-05-07"
+    },
+    {
+      "id": "tournefort-1717",
+      "type": "book",
+      "title": "Relation d'un voyage du Levant",
+      "authors": ["Joseph Pitton de Tournefort"],
+      "publication": "Imprimerie Royale, Paris",
+      "date": "1717"
+    },
+    {
+      "id": "calmet-1746",
+      "type": "book",
+      "title": "Dissertations sur les apparitions des esprits, et sur les vampires ou les revenans de Hongrie, de Moravie, etc.",
+      "authors": ["Augustin Calmet"],
+      "publication": "Debure l'aîné",
+      "date": "1746"
+    },
+    {
+      "id": "barber-1988",
+      "type": "book",
+      "title": "Vampires, Burial, and Death: Folklore and Reality",
+      "authors": ["Paul Barber"],
+      "publication": "Yale University Press",
+      "date": "1988",
+      "isbn": "978-0300048599"
+    }
+  ]
 }
